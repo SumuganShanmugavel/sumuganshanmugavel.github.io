@@ -1,5 +1,0 @@
-Image names the site looks for:
-portrait.jpg (optional)
-<project>-cover.jpg, <project>-1.jpg, <project>-2.jpg
-Projects: ankle-rehab-exoskeleton, waterway-cleanup-hexacopter, lumbar-spine-3d-ultrasound, bolted-joint-stiffness-fea, composite-wing-testing
-Use lowercase .jpg names exactly as shown.
